@@ -1,0 +1,13 @@
+# 遊戲把 Roslyn 編譯產物寫回 Package/<mod>/。用 deploy.sh --link 時
+# 那些會落在 mods/ 底下，不該進版控。
+*.dll
+*.pdb
+mods/*/[a-z]*.log
+
+# 打包暫存（不保證與源碼同步；要交付的成品在 mods/dist/）
+mods/build/
+
+# 編輯器雜物
+*.swp
+*~
+.DS_Store

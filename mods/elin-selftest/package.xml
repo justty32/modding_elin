@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Meta>
+  <title>Elin Modkit Selftest</title>
+  <id>justty32.elin.selftest</id>
+  <author>justty32</author>
+  <loadPriority>100</loadPriority>
+  <version>0.23.317</version>
+  <tags>Custom</tags>
+  <description>Elin Modkit Selftest</description>
+  <builtin>false</builtin>
+</Meta>
